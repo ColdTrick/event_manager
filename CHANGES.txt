@@ -1,6 +1,10 @@
 Version history
 ===============
 
+22.0.1 (2026-12-03):
+
+- fixed: invalid casting of input type for event type and region filter in ical export
+
 22.0 (2026-11-12):
 
 - changed: filter menu logic more in line with core
