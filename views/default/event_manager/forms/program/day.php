@@ -72,7 +72,7 @@ $form_body .= elgg_view_field([
 
 $form_body .= elgg_view_field([
 	'#type' => 'submit',
-	'text' => elgg_echo('submit'),
+	'text' => elgg_echo('save'),
 	'class' => 'mtm',
 ]);
 $form_body .= elgg_view_field([
